@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trivia Game - Logística</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <section class="screen start-screen" id="startScreen">
+        <div class="sky sky-left"></div>
+        <div class="sky sky-right"></div>
+        <div class="spark spark-one"></div>
+        <div class="spark spark-two"></div>
+        <h1>TRIVIA<br />GAME</h1>
+        <button class="pixel-button" id="startButton" type="button">INICIAR</button>
+        <div class="ground"></div>
+      </section>
+
+      <section class="screen setup-screen hidden" id="setupScreen">
+        <p class="pixel-kicker">TIMES</p>
+        <h2>Escolha os times</h2>
+        <div class="team-picker" id="teamPicker"></div>
+        <button class="pixel-button" id="playButton" type="button">JOGAR</button>
+      </section>
+
+      <section class="screen quiz-screen hidden" id="quizScreen" aria-live="polite">
+        <aside class="scoreboard" id="scoreboard"></aside>
+
+        <section class="question-card">
+          <div class="turn-pill" id="turnPill"></div>
+          <div class="question-meta">
+            <span id="questionNumber">Questão 1</span>
+            <span id="questionCount">1 de 30</span>
+          </div>
+          <div class="progress-wrap" aria-label="Progresso do quiz">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <h2 id="questionText"></h2>
+          <div class="options" id="options"></div>
+          <p class="feedback" id="feedback"></p>
+          <footer class="actions">
+            <button class="secondary" id="restartButton" type="button">Reiniciar</button>
+            <button id="nextButton" type="button" disabled>Próxima</button>
+          </footer>
+        </section>
+      </section>
+
+      <section class="screen result-screen hidden" id="resultPanel">
+        <p class="pixel-kicker">RESULTADO</p>
+        <h2 id="resultTitle"></h2>
+        <div class="podium" id="podium"></div>
+        <div class="result-actions">
+          <button id="reviewButton" type="button">Ver revisão</button>
+          <button class="secondary" id="tryAgainButton" type="button">Jogar de novo</button>
+        </div>
+        <div class="review hidden" id="review"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
